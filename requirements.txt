@@ -73,7 +73,7 @@ chromadb>=0.5.10,<0.6.0
 # Future: workflow orchestration
 # prefect>=2.0.0
 
-alembic>=1.13.0
+alembic>=1.20.1
 
 # dbt — SQL transformation layer (Tier 2 — deferred; dbt/ directory gitignored)
 # Enable when dbt models are actively maintained:
